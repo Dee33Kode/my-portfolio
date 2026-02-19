@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth; /* Makes the scroll animate instead of jump */
+  scroll-padding-top: 100px; /* Prevents the fixed header from covering section titles */
+}
