@@ -21,7 +21,7 @@ const Header = () => {
         
         {/* Logo can still use anchor or Link depending on preference */}
         <a href="/" className="hover:opacity-80 transition-opacity flex items-center">
-           <Logo className="w-25 h-auto" />
+           <Logo className="w-20 h-auto" />
         </a>
 
         <nav className='hidden md:block'>

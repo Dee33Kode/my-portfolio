@@ -1,5 +1,5 @@
 import React from 'react'
-import Header from '../static/Header'
+import Header from '../static/header'
 import Hero from '../components/sections/Hero'
 import About from '../components/sections/About'
 import Project from '../components/sections/Project'
